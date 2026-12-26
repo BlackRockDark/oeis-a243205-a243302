@@ -18,6 +18,11 @@ rev = "v4.38.0-rc2"
 name = "Search"
 precompileModules = true
 
+# the search program with one more cut-off rule, used for the 12 x 12 board
+[[lean_lib]]
+name = "PrunedSearch"
+precompileModules = true
+
 # definitions of the boards, and the proof that the search program is right
 [[lean_lib]]
 name = "Integ"

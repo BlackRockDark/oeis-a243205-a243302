@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Checks the six deletion patterns (upper bounds) and runs a small brute-force control. Standard library only."""
+"""Checks the seven deletion patterns (upper bounds) and runs a small brute-force control. Standard library only."""
 from itertools import combinations
 import re, sys
 
