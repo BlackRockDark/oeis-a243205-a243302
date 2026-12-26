@@ -1,0 +1,7 @@
+# board, claimed total, pattern in sweep order (X = deleted). Q: row by row. T: longest row first, up to the apex.
+Q10 36 --------X--XX---XX--X--X-X--------X-X------X---X----X-----X--X-X---X-XX---X-X--------X--------X-----
+Q11 41 ------X----------X--------XX--------X--X----X-X----X----X------XXX--X----X------X---X-------X-X---------X----------X-----
+T11 29 -------X---------X---XXXXXX--------X-------X----XX-XXX-X----------
+T12 33 -------X----------X----XXXXXX---------XXX-----X--X----X--XXXX-----X----X------
+T13 36 -----X--X--------X--X-------X--X----XXX---XXXX--X--X-----X-X-----XX----X-X--X--X----X------
+T14 40 ------X---X--------X---X-----XXX----X--XX--X---X------XXXX------X--X----X---XXXX------X-----XX----X------

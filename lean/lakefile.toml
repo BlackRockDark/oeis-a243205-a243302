@@ -1,0 +1,34 @@
+name = "integ"
+version = "0.1.0"
+defaultTargets = ["Final"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.38.0-rc2"
+
+# the search program: compiled, because native_decide runs it
+[[lean_lib]]
+name = "Search"
+precompileModules = true
+
+# definitions of the boards, and the proof that the search program is right
+[[lean_lib]]
+name = "Integ"
+globs = ["Integ.+"]
+
+# one certified run per board and piece size
+[[lean_lib]]
+name = "Run"
+globs = ["Run.+"]
+
+# the theorems
+[[lean_lib]]
+name = "Final"
+globs = ["Final.+"]
